@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wi-Fi Floating Button</string>
+    <string name="permission_status">Разрешение на поверх окон: %1$s</string>
+    <string name="permission_granted">выдано</string>
+    <string name="permission_not_granted">не выдано</string>
+    <string name="btn_grant_permission">Выдать разрешение</string>
+    <string name="btn_granted">Выдано</string>
+    <string name="timer_label">Выключение на: %1$d сек.</string>
+    <string name="btn_start">Запустить кнопку</string>
+    <string name="btn_stop">Остановить кнопку</string>
+    <string name="wifi_toggle_hint">Нажмите для переключения Wi-Fi</string>
+    <string name="wifi_timer_hint">Долгое нажатие для таймера</string>
+    <string name="notification_channel_name">Floating Button Service</string>
+    <string name="notification_title">Плавающая кнопка активна</string>
+    <string name="notification_text">Wi-Fi управление доступно</string>
+    <string name="android_10_warning">На Android 10+ прямое управление Wi-Fi ограничено. Может потребоваться ручное переключение в настройках.</string>
+</resources>
