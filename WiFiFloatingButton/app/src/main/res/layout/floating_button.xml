@@ -13,7 +13,7 @@
         android:contentDescription="@string/wifi_toggle_hint"
         android:padding="12dp"
         android:scaleType="centerInside"
-        android:src="@android:drawable/ic_wifi_signal_4" />
+        android:src="@drawable/ic_wifi_on" />
 
     <!-- Индикатор таймера (цифры) -->
     <TextView
