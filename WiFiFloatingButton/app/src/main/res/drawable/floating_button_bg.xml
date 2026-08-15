@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    
+    <!-- Цвет фона будет меняться программно в зависимости от состояния Wi-Fi -->
+    <solid android:color="@color/wifi_enabled" />
+    
+    <stroke
+        android:width="2dp"
+        android:color="@android:color/white" />
+    
+    <size
+        android:width="60dp"
+        android:height="60dp" />
+</shape>
